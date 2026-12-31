@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --page-bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --surface-soft: #F3EEE6;
+  --ink: #2C2825;
+  --muted: #6E655E;
+  --accent: #B86B4B;
+  --accent-soft: #F4E6DF;
+  --line: #E6DED4;
+  --sage: #4A745A;
+}
+
+/* Eye-friendly calm palettes that shift smoothly as you scroll */
+body[data-mood="linen"] {
+  --page-bg: #FAF7F2;
+  --surface-soft: #F2ECE3;
+  --ink: #2C2825;
+  --muted: #6E655E;
+  --accent: #B86B4B;
+  --accent-soft: #F3E4DC;
+  --line: #E6DDD1;
+}
+
+body[data-mood="sage"] {
+  --page-bg: #F1F5F0;
+  --surface-soft: #E5ECE4;
+  --ink: #243027;
+  --muted: #58665B;
+  --accent: #4A745A;
+  --accent-soft: #DEEAE0;
+  --line: #D5E0D5;
+}
+
+body[data-mood="clay"] {
+  --page-bg: #F7EFE8;
+  --surface-soft: #EFE3D9;
+  --ink: #302620;
+  --muted: #705F54;
+  --accent: #A85D42;
+  --accent-soft: #F0DFD6;
+  --line: #E3D3C6;
+}
+
+body[data-mood="mist"] {
+  --page-bg: #EFF3F4;
+  --surface-soft: #E3EAEB;
+  --ink: #232F32;
+  --muted: #5A686C;
+  --accent: #466A73;
+  --accent-soft: #DBE6E9;
+  --line: #D2DCE0;
+}
+
+body[data-mood="oat"] {
+  --page-bg: #F6F1F0;
+  --surface-soft: #EDE4E3;
+  --ink: #2E2527;
+  --muted: #6D5E61;
+  --accent: #9E5E68;
+  --accent-soft: #EFE1E3;
+  --line: #E2D5D7;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 1.1s ease, color 0.8s ease;
+}
+
+/* Soft editorial serif for headings (handcrafted boutique feel) */
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.themed-header {
+  background-color: color-mix(in srgb, var(--page-bg) 92%, transparent);
+  border-color: var(--line);
+  transition: background-color 1.1s ease, border-color 0.9s ease;
+}
+
+.themed-card {
+  background-color: var(--surface);
+  border-color: var(--line);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.9s ease;
+}
+
+.themed-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -16px rgba(44, 40, 37, 0.22);
+}
+
+.themed-soft {
+  background-color: var(--surface-soft);
+  border-color: var(--line);
+  transition: background-color 1.1s ease, border-color 0.9s ease;
+}
+
+.themed-accent-bg {
+  background-color: var(--accent);
+  color: #FFFFFF;
+  transition: background-color 0.9s ease, opacity 0.2s ease;
+}
+
+.themed-accent-bg:hover {
+  opacity: 0.92;
+}
+
+.themed-accent-text {
+  color: var(--accent);
+  transition: color 0.9s ease;
+}
+
+.themed-accent-soft {
+  background-color: var(--accent-soft);
+  color: var(--ink);
+  transition: background-color 0.9s ease, color 0.8s ease;
+}
+
+.themed-ink-bg {
+  background-color: var(--ink);
+  color: #FAF7F2;
+  transition: background-color 0.9s ease;
+}
+
+.themed-border {
+  border-color: var(--line);
+  transition: border-color 0.9s ease;
+}
+
+.themed-muted {
+  color: var(--muted);
+  transition: color 0.8s ease;
+}
+
+/* Subtle paper-grain feel instead of flashy gradients */
+.paper-frame {
+  background: linear-gradient(160deg, var(--surface) 0%, var(--surface-soft) 100%);
+  border: 1px solid var(--line);
+  transition: background 1.1s ease, border-color 0.9s ease;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.img-zoom {
+  transition: transform 0.5s ease;
+}
+.group:hover .img-zoom {
+  transform: scale(1.03);
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+.drawer-enter {
+  animation: slideInRight 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up {
+  animation: fadeUp 0.22s ease forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.img-portrait {
+  object-position: center 20%;
+}
+
+/* Respect users who prefer less motion or instant transitions */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle, classy holiday season accents */
+.holiday-lights {
+  position: relative;
+  background: linear-gradient(90deg, #2C3A32 0%, #3E332C 50%, #2C3A32 100%);
+  color: #FAF7F2;
+}
+.holiday-bulb {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  margin: 0 3px;
+  opacity: 0.85;
+  animation: bulbGlow 2.8s ease-in-out infinite;
+}
+.holiday-bulb:nth-child(2n) { animation-delay: 0.7s; background: #E9C46A; }
+.holiday-bulb:nth-child(2n+1) { background: #F4E6DF; }
+.holiday-bulb:nth-child(3n) { animation-delay: 1.4s; background: #C87D65; }
+@keyframes bulbGlow {
+  0%, 100% { opacity: 0.45; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+.swatch-dot {
+  position: relative;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.swatch-dot.sold-out::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -1px;
+  right: -1px;
+  height: 1.5px;
+  background: #B91C1C;
+  transform: rotate(-45deg);
+}
+
+#snowLayer {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  overflow: hidden;
+}
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  text-shadow: 0 0 4px rgba(44, 40, 37, 0.18);
+  animation: snowFall linear infinite;
+}
+@keyframes snowFall {
+  to { transform: translateY(105vh) translateX(24px); }
+}

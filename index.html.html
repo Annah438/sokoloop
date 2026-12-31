@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SokoLoop — Handpicked Pre-Loved &amp; New Finds | Nairobi</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased" data-mood="linen">
+
+  <!-- Calm Top Strip -->
+  <div class="themed-ink-bg text-xs py-2 px-4 text-center tracking-wide">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+      <span>Free rider delivery anywhere in Nairobi</span>
+      <span class="opacity-35">&bull;</span>
+      <span>5-day easy returns</span>
+      <span class="hidden sm:inline opacity-35">&bull;</span>
+      <span class="hidden sm:inline">First order? Use <strong>KARIBU10</strong> for 10% off</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 themed-header backdrop-blur-md border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <button type="button" id="brandLogoBtn" class="flex items-center gap-2.5 shrink-0 text-left focus:outline-none">
+        <span class="w-9 h-9 rounded-full themed-accent-bg flex items-center justify-center font-display text-lg font-semibold">S</span>
+        <span class="leading-tight">
+          <span class="block font-display text-xl font-semibold">SokoLoop</span>
+          <span class="block text-[10px] uppercase tracking-[0.14em] themed-muted hidden sm:block">Nairobi Market</span>
+        </span>
+      </button>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium themed-muted">
+        <a href="#catalog" data-jump-filter="all" class="hover:opacity-70 transition-opacity">Shop</a>
+        <a href="#sell-with-us" class="hover:opacity-70 transition-opacity">Sell With Us</a>
+        <a href="#track-order" class="hover:opacity-70 transition-opacity">Track Order</a>
+        <button type="button" id="openSizeGuideNav" class="hover:opacity-70 transition-opacity">Size &amp; Grade Guide</button>
+        <a href="#returns" class="hover:opacity-70 transition-opacity">Returns</a>
+        <a href="#reviews" class="hover:opacity-70 transition-opacity">Reviews</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-2.5 flex-1 max-w-sm justify-end">
+        <div class="relative hidden sm:block flex-1">
+          <i data-lucide="search" class="w-4 h-4 themed-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input type="text" id="desktopSearch" placeholder="Search phones, clothes, shoes..." class="w-full pl-9 pr-8 py-2 rounded-full bg-white border themed-border text-sm focus:outline-none" />
+          <button type="button" id="clearDesktopSearch" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 themed-muted" aria-label="Clear search"><i data-lucide="x" class="w-4 h-4"></i></button>
+        </div>
+
+        <button type="button" id="wishlistNavBtn" class="relative p-2.5 rounded-full bg-white border themed-border" aria-label="Saved items">
+          <i data-lucide="heart" class="w-4 h-4 themed-accent-text"></i>
+          <span id="wishlistBadge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full themed-accent-bg text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <button type="button" id="cartNavBtn" class="relative inline-flex items-center gap-2 px-4 py-2 rounded-full themed-ink-bg text-sm font-semibold">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Basket</span>
+          <span id="cartBadge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-white text-[#2C2825] text-xs font-bold flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sm:hidden px-4 pb-3 flex gap-2">
+      <div class="relative flex-1">
+        <i data-lucide="search" class="w-4 h-4 themed-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+        <input type="text" id="mobileSearch" placeholder="Search items..." class="w-full pl-9 pr-4 py-2 rounded-full bg-white border themed-border text-sm focus:outline-none" />
+      </div>
+      <button type="button" id="openSizeGuideMobile" class="px-3.5 py-2 rounded-full bg-white border themed-border text-xs font-semibold">Sizes</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero (Mood: Warm Linen) -->
+    <section data-mood="linen" data-mood-label="Warm Linen" class="mood-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-14">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <p class="text-xs uppercase tracking-[0.18em] themed-accent-text font-semibold">Westlands, Nairobi &bull; Est. 2026</p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-medium leading-[1.08]">
+            Good things deserve a <em class="italic">second story</em> — or a fresh start.
+          </h1>
+          <p class="themed-muted text-base leading-relaxed max-w-lg">
+            We handpick and clean second-hand clothes and electronics, test refurbished <strong>Samsung &amp; iPhones only</strong>, and stock brand-new shoes, makeup, and phones. Every piece is photographed on real people where fit matters.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#catalog" data-jump-condition="all" class="inline-flex items-center gap-2 px-6 py-3 rounded-full themed-accent-bg text-sm font-semibold">
+              <span>Browse today's finds</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#sell-with-us" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border themed-border text-sm font-semibold">
+              <span>Sell something of yours</span>
+            </a>
+          </div>
+          <div class="pt-5 border-t themed-border grid grid-cols-3 gap-4 max-w-md">
+            <div>
+              <div class="font-display text-xl font-semibold">KSh 0</div>
+              <div class="text-xs themed-muted">Inside Nairobi</div>
+            </div>
+            <div>
+              <div class="font-display text-xl font-semibold">5 days</div>
+              <div class="text-xs themed-muted">Easy returns</div>
+            </div>
+            <div>
+              <div class="font-display text-xl font-semibold" id="heroRatingStat">4.8 / 5</div>
+              <div class="text-xs themed-muted">From real buyers</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-[2rem] overflow-hidden border themed-border shadow-sm bg-white p-2">
+            <div class="rounded-[1.6rem] overflow-hidden aspect-[4/3]">
+              <img src="images/hero.jpg" alt="Young shoppers in Nairobi wearing denim jackets and sneakers" class="w-full h-full object-cover object-center" />
+            </div>
+            <div class="px-4 py-3 flex items-center justify-between text-xs themed-muted">
+              <span>Photographed outdoors in Nairobi</span>
+              <span class="font-semibold themed-accent-text">Real fit, no stock guesswork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Human Note Strip -->
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="themed-soft rounded-2xl p-5 border">
+          <div class="font-display text-base font-medium mb-1">Free Nairobi riders</div>
+          <p class="text-xs themed-muted leading-relaxed">Order before 2 PM and our rider usually drops it off the same day.</p>
+        </div>
+        <div class="themed-soft rounded-2xl p-5 border">
+          <div class="font-display text-base font-medium mb-1">5-day honest returns</div>
+          <p class="text-xs themed-muted leading-relaxed">If the fit feels off or you change your mind, send it back within 5 days.</p>
+        </div>
+        <div class="themed-soft rounded-2xl p-5 border">
+          <div class="font-display text-base font-medium mb-1">Samsung &amp; iPhone only</div>
+          <p class="text-xs themed-muted leading-relaxed">Every refurbished phone is checked across 32 points and 85%+ battery.</p>
+        </div>
+        <div class="themed-soft rounded-2xl p-5 border">
+          <div class="font-display text-base font-medium mb-1">M-Pesa &amp; cards</div>
+          <p class="text-xs themed-muted leading-relaxed">Pay with M-Pesa, Visa, Mastercard, or debit — whichever feels easiest.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog (Mood: Soft Sage) -->
+    <section id="catalog" data-mood="sage" data-mood-label="Soft Sage" class="mood-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t themed-border">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.16em] themed-accent-text font-semibold mb-1">On the rack right now</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-medium">Shop the collection</h2>
+          <p class="text-sm themed-muted mt-1">Unsure about fit or battery health? <button type="button" id="openSizeGuideInline" class="themed-accent-text font-semibold underline">Open the size &amp; phone grade guide</button></p>
+        </div>
+
+        <div class="inline-flex bg-white p-1 rounded-full border themed-border self-start" role="tablist" aria-label="Filter by condition">
+          <button type="button" data-cond="all" class="cond-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all themed-ink-bg">All</button>
+          <button type="button" data-cond="preloved" class="cond-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium themed-muted">Second-Hand</button>
+          <button type="button" data-cond="refurbished" class="cond-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium themed-muted">Refurbished</button>
+          <button type="button" data-cond="new" class="cond-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium themed-muted">Brand New</button>
+        </div>
+      </div>
+
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
+        <div id="categoryChips" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        <div class="flex items-center gap-3 shrink-0 self-end lg:self-auto">
+          <span id="resultsCount" class="text-xs themed-muted">11 finds</span>
+          <select id="sortSelect" aria-label="Sort products" class="px-3.5 py-2 rounded-full bg-white border themed-border text-xs sm:text-sm font-medium focus:outline-none">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="refurbNotice" class="hidden mb-6 rounded-2xl themed-soft border p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <div class="font-display text-lg font-medium">Only Samsung &amp; iPhone in our refurbished cabinet</div>
+          <p class="text-xs themed-muted mt-1">Factory unlocked, battery tested above 85%, 6-month warranty, and covered by our 5-day return window.</p>
+        </div>
+        <button type="button" id="openRefurbGuideBtn" class="px-4 py-2 rounded-full bg-white border themed-border text-xs font-semibold shrink-0">Read Grade Card</button>
+      </div>
+
+            <div id="hygieneNotice" class="hidden mb-6 p-4 rounded-2xl themed-accent-soft border themed-border text-xs sm:text-sm flex items-start gap-3">
+        <i data-lucide="shield-check" class="w-4 h-4 shrink-0 mt-0.5 themed-accent-text"></i>
+        <span><strong>Hygiene promise:</strong> All undergarments, lingerie, boxers, swimwear/bikinis, and wigs are sold <strong>strictly brand new &amp; sealed</strong>. They cannot be listed second-hand and must stay unworn/sealed for 5-day returns.</span>
+      </div>
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="loadMoreWrap" class="hidden mt-10 flex flex-col items-center gap-2">
+          <div id="loadMoreMeta" class="text-xs themed-muted"></div>
+          <button type="button" id="loadMoreBtn" class="px-6 py-2.5 rounded-full border themed-border bg-white text-sm font-medium hover:shadow-sm transition-shadow">Load more finds</button>
+        </div>
+
+      <div id="emptyCatalog" class="hidden text-center py-16 rounded-3xl bg-white border themed-border">
+        <h3 class="font-display text-2xl font-medium">Nothing matched that search</h3>
+        <p class="text-sm themed-muted mt-1 mb-5">Try another word or browse all categories.</p>
+        <button type="button" id="resetFiltersBtn" class="px-5 py-2.5 rounded-full themed-accent-bg text-sm font-semibold">Show everything</button>
+      </div>
+    </section>
+
+    <!-- Sell With Us (Mood: Muted Clay) -->
+    <section id="sell-with-us" data-mood="clay" data-mood-label="Muted Clay" class="mood-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t themed-border">
+      <div class="paper-frame rounded-[2rem] overflow-hidden grid lg:grid-cols-12">
+        <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-center">
+          <p class="text-xs uppercase tracking-[0.16em] themed-accent-text font-semibold mb-2">Pass it on</p>
+          <h2 class="font-display text-3xl font-medium leading-tight mb-3">Ready to let something go?</h2>
+          <p class="text-sm themed-muted leading-relaxed mb-5">If you have a jacket you barely wear, kids' clothes they outgrew, or a clean Samsung or iPhone you're upgrading from, add it here and put it in front of Nairobi shoppers today.</p>
+          <ul class="space-y-2 text-xs themed-muted">
+            <li>&bull; Free pickup within Nairobi once it sells</li>
+            <li>&bull; Fast M-Pesa payout right after delivery</li>
+            <li>&bull; Refurbished phones must be Samsung or iPhone</li>
+          </ul>
+        </div>
+
+        <form id="sellForm" class="lg:col-span-7 bg-white p-8 sm:p-10 space-y-4 border-t lg:border-t-0 lg:border-l themed-border">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div><label class="block text-xs font-semibold themed-muted mb-1">What are you selling?</label><input id="sellName" type="text" required placeholder="e.g. Pre-loved denim skirt" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm focus:outline-none" /></div>
+            <div><label class="block text-xs font-semibold themed-muted mb-1">Asking price (KSh)</label><input id="sellPrice" type="number" min="100" required placeholder="e.g. 1800" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm focus:outline-none" /></div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold themed-muted mb-1">Category</label>
+              <select id="sellCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-white border themed-border text-sm">
+                <option value="phones-new">New phones</option>
+                <option value="refurbished-phones">Refurbished phones (Samsung &amp; iPhone only)</option>
+                <option value="women">Women's wear, bags &amp; wigs</option>
+                <option value="women-shoes">Women's shoes (heels, sneakers, sandals)</option>
+                <option value="men">Men's wear &amp; loungewear</option>
+                <option value="men-shoes">Men's shoes (official, casual, sneakers)</option>
+                <option value="teens">Teens (summer, winter, beach &amp; shoes)</option>
+                <option value="kids">Kids 0–12 yrs (newborn, winter, summer, shoes)</option>
+                <option value="electronics-new">TVs, fridges &amp; new appliances</option>
+                <option value="electronics-used">Used electronics &amp; appliances</option>
+                <option value="beddings">Beddings &amp; home essentials</option>
+                <option value="makeup-new">Makeup, beauty &amp; wigs</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold themed-muted mb-1">Condition</label>
+              <select id="sellCondition" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm">
+                <option value="preloved">Second-Hand • Gently Used</option>
+                <option value="refurbished">Refurbished • Grade A</option>
+                <option value="new">Brand New • Unused</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 items-center">
+            <div><label class="block text-xs font-semibold themed-muted mb-1">Size or storage</label><input id="sellSize" type="text" placeholder="e.g. Size M or 128GB" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm focus:outline-none" /></div>
+            <div><label class="block text-xs font-semibold themed-muted mb-1">Add a photo</label><input id="sellPhoto" type="file" accept="image/*" class="w-full text-xs themed-muted file:mr-3 file:py-2 file:px-3 file:rounded-full file:border-0 file:bg-[#F3E4DC] file:text-[#2C2825] file:font-semibold" /></div>
+          </div>
+          <div><label class="block text-xs font-semibold themed-muted mb-1">A quick honest note</label><textarea id="sellDesc" rows="2" required placeholder="Mention fit, color, battery health, or any tiny mark..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm focus:outline-none"></textarea></div>
+          <div class="flex items-center justify-between gap-4 pt-1">
+            <div id="sellPreviewWrap" class="hidden flex items-center gap-2 text-xs font-semibold themed-accent-text">
+              <img id="sellPreviewImg" src="" alt="Preview" class="w-10 h-10 rounded-lg object-cover border themed-border" />
+              <span>Photo attached</span>
+            </div>
+            <button type="submit" class="ml-auto px-6 py-2.5 rounded-full themed-accent-bg text-sm font-semibold">Post to market</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Track Order & Delivery (Mood: Misty Slate) -->
+    <section id="track-order" data-mood="mist" data-mood-label="Misty Slate" class="mood-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t themed-border space-y-10">
+      <div class="bg-white rounded-[2rem] border themed-border p-7 sm:p-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] themed-accent-text font-semibold mb-1">Where's my parcel?</p>
+            <h2 class="font-display text-3xl font-medium">Track your order</h2>
+            <p class="text-sm themed-muted mt-1">Try sample IDs <strong>SL-2026-1042</strong> or <strong>SL-2026-2088</strong>, or any order you just placed.</p>
+          </div>
+          <form id="trackForm" class="flex gap-2 w-full md:w-auto">
+            <input id="trackInput" type="text" placeholder="e.g. SL-2026-1042" class="flex-1 md:w-56 px-4 py-2.5 rounded-full bg-[#F5F8F8] border themed-border text-sm font-semibold uppercase focus:outline-none" />
+            <button type="submit" class="px-5 py-2.5 rounded-full themed-accent-bg text-sm font-semibold shrink-0">Check status</button>
+          </form>
+        </div>
+        <div id="trackResult" class="hidden"></div>
+      </div>
+
+      <div id="delivery-info" class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-4">
+          <h3 class="font-display text-2xl sm:text-3xl font-medium">Simple delivery rates across Kenya.</h3>
+          <p class="text-sm themed-muted leading-relaxed">If you're anywhere inside Nairobi County, delivery is on us. Outside Nairobi, we send parcels via trusted couriers and text you the dispatch details.</p>
+          <a href="https://wa.me/254723294833?text=Hi%20SokoLoop!%20I%20would%20like%20help%20with%20an%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#2E7D5B] text-white text-xs font-semibold hover:opacity-90">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Message a real person on WhatsApp</span>
+          </a>
+        </div>
+        <div class="lg:col-span-7 bg-white rounded-3xl border themed-border overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="themed-soft text-xs uppercase themed-muted border-b themed-border">
+                <tr><th class="px-6 py-3">Location</th><th class="px-6 py-3">Typical arrival</th><th class="px-6 py-3 text-right">Fee</th></tr>
+              </thead>
+              <tbody class="divide-y themed-border">
+                <tr class="themed-accent-soft"><td class="px-6 py-3.5 font-semibold">Nairobi County (all estates)</td><td class="px-6 py-3.5">Same day – 24 hrs</td><td class="px-6 py-3.5 text-right font-bold">FREE</td></tr>
+                <tr><td class="px-6 py-3.5">Kiambu, Thika, Syokimau, Machakos</td><td class="px-6 py-3.5 themed-muted">1 business day</td><td class="px-6 py-3.5 text-right font-semibold">KSh 250</td></tr>
+                <tr><td class="px-6 py-3.5">Nakuru, Naivasha, Nyeri, Nanyuki</td><td class="px-6 py-3.5 themed-muted">1 – 2 business days</td><td class="px-6 py-3.5 text-right font-semibold">KSh 350</td></tr>
+                <tr><td class="px-6 py-3.5">Mombasa, Kisumu, Eldoret, Kakamega</td><td class="px-6 py-3.5 themed-muted">2 business days</td><td class="px-6 py-3.5 text-right font-semibold">KSh 450</td></tr>
+                <tr><td class="px-6 py-3.5">Other towns in Kenya</td><td class="px-6 py-3.5 themed-muted">2 – 3 business days</td><td class="px-6 py-3.5 text-right font-semibold">KSh 550</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Day Return Policy & Reviews (Mood: Warm Oat) -->
+    <section id="returns" data-mood="oat" data-mood-label="Warm Oat" class="mood-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t themed-border space-y-14">
+      <div class="paper-frame rounded-[2rem] p-8 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5">
+          <p class="text-xs uppercase tracking-[0.16em] themed-accent-text font-semibold mb-2">No stress shopping</p>
+          <h2 class="font-display text-3xl font-medium leading-tight mb-3">5-day easy return policy</h2>
+          <p class="text-sm themed-muted leading-relaxed">Something didn't fit or feel quite right? Let us know within <strong>5 days of delivery</strong>. We'll swap it out or refund you to M-Pesa or your card.</p>
+        </div>
+        <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4 text-xs">
+          <div class="bg-white rounded-2xl p-5 border themed-border"><div class="font-display text-base font-medium mb-1">1. Reach out</div><p class="themed-muted leading-relaxed">Send us a quick note via chat or WhatsApp within 5 days.</p></div>
+          <div class="bg-white rounded-2xl p-5 border themed-border"><div class="font-display text-base font-medium mb-1">2. Keep tags on</div><p class="themed-muted leading-relaxed">Items stay unused/unwashed with boxes and makeup seals intact.</p></div>
+          <div class="bg-white rounded-2xl p-5 border themed-border"><div class="font-display text-base font-medium mb-1">3. Quick refund</div><p class="themed-muted leading-relaxed">Free Nairobi pickup and refund within 24–48 hrs after check.</p></div>
+        </div>
+      </div>
+
+      <div id="reviews">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs uppercase tracking-[0.16em] themed-accent-text font-semibold mb-1">Word on the street</p>
+            <h2 class="font-display text-3xl font-medium">Notes from our shoppers</h2>
+          </div>
+          <button type="button" id="toggleReviewFormBtn" class="px-5 py-2.5 rounded-full themed-accent-bg text-sm font-semibold self-start md:self-auto">Leave a review</button>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 space-y-6">
+            <div class="bg-white rounded-3xl p-6 border themed-border">
+              <div class="flex items-end gap-3 mb-2">
+                <div id="avgRatingNumber" class="font-display text-5xl font-medium">4.8</div>
+                <div class="pb-1.5">
+                  <div id="avgStarsRow" class="flex items-center gap-0.5 text-[#C8943E]"></div>
+                  <div id="totalReviewsLabel" class="text-xs themed-muted mt-1">Based on 4 reviews</div>
+                </div>
+              </div>
+              <div id="ratingBars" class="space-y-2 mt-5"></div>
+            </div>
+
+            <form id="reviewForm" class="bg-white rounded-3xl p-6 border themed-border space-y-4">
+              <h3 class="font-display text-lg font-medium">How did we do?</h3>
+              <div><label class="block text-xs font-semibold themed-muted mb-1">Rating</label><div id="starPicker" class="flex items-center gap-1"></div></div>
+              <div><label for="reviewName" class="block text-xs font-semibold themed-muted mb-1">Your name</label><input id="reviewName" type="text" required placeholder="e.g. Amina W." class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F7] border themed-border text-sm focus:outline-none" /></div>
+              <div><label for="reviewProduct" class="block text-xs font-semibold themed-muted mb-1">What you bought</label><select id="reviewProduct" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F7] border themed-border text-sm"></select></div>
+              <div><label for="reviewText" class="block text-xs font-semibold themed-muted mb-1">Your honest take</label><textarea id="reviewText" rows="3" required placeholder="Fit, delivery speed, condition..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F7] border themed-border text-sm focus:outline-none"></textarea></div>
+              <button type="submit" class="w-full py-2.5 rounded-full themed-ink-bg text-sm font-semibold">Post review</button>
+            </form>
+          </div>
+          <div class="lg:col-span-8"><div id="reviewsList" class="grid sm:grid-cols-2 gap-4"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="themed-ink-bg py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+      <div>
+        <div class="font-display text-2xl font-medium mb-2">SokoLoop</div>
+        <p class="text-xs leading-relaxed opacity-70">Handpicked pre-loved fashion &amp; tech, refurbished Samsung &amp; iPhones, and brand-new essentials from Westlands, Nairobi.</p>
+      </div>
+      <div>
+        <div class="font-semibold mb-3">Shop</div>
+        <ul class="space-y-2 text-xs opacity-80">
+          <li><a href="#catalog" data-jump-cat="refurbished-phones" class="hover:underline">Refurbished Samsung &amp; iPhone</a></li>
+          <li><a href="#sell-with-us" class="hover:underline">Sell your item</a></li>
+          <li><a href="#track-order" class="hover:underline">Track your order</a></li>
+          <li><button type="button" id="openSizeGuideFooter" class="hover:underline">Size &amp; grade guide</button></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-3">Care</div>
+        <ul class="space-y-2 text-xs opacity-80">
+          <li><a href="#returns" class="hover:underline">5-day return policy</a></li>
+          <li><a href="#delivery-info" class="hover:underline">Delivery fees</a></li>
+          <li><a href="#reviews" class="hover:underline">Shopper reviews</a></li>
+          <li><button type="button" id="footerChatBtn" class="hover:underline">Help desk chat</button></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-3">Find us</div>
+        <p class="text-xs opacity-70 leading-relaxed">Westlands, Nairobi, Kenya<br />Mon – Sat, 8:00 AM – 7:00 PM<br />M-Pesa, Visa, Mastercard &amp; Debit</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-white/10 text-xs opacity-50 flex flex-col sm:flex-row justify-between gap-2">
+      <span>&copy; 2026 SokoLoop Nairobi</span>
+      <span>Prices in Kenyan Shillings (KSh)</span>
+    </div>
+  </footer>
+
+  <!-- Subtle Floating Scroll-Palette Indicator -->
+  <button type="button" id="snowToggleBtn" title="Toggle gentle holiday snow" class="hidden sm:flex fixed bottom-16 left-5 z-30 items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border themed-border text-[11px] font-medium themed-muted shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+    <span>&#10052;</span><span id="snowToggleLabel">Holiday snow</span>
+  </button>
+  <button type="button" id="moodIndicator" title="Click to lock or unlock this scroll palette" class="hidden sm:flex fixed bottom-5 left-5 z-30 items-center gap-2 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur-md border themed-border text-[11px] font-medium themed-muted shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+    <span class="w-2.5 h-2.5 rounded-full themed-accent-bg"></span>
+    <span id="moodLabel">Warm Linen</span>
+    <span id="moodLockIcon" class="text-[10px] opacity-65">Auto</span>
+  </button>
+
+  <!-- Size & Grade Modal -->
+  <div id="guideModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/45 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl fade-up border themed-border">
+      <div class="sticky top-0 bg-white px-6 py-4 border-b themed-border flex items-center justify-between">
+        <div class="font-display text-xl font-medium">Size Guide &amp; Phone Grades</div>
+        <button type="button" id="closeGuideModal" class="p-2 rounded-full themed-soft"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-6 space-y-5">
+        <div class="inline-flex themed-soft p-1 rounded-full">
+          <button type="button" data-guide-tab="sizes" class="guide-tab px-4 py-1.5 rounded-full text-xs font-semibold themed-ink-bg">Clothes &amp; Shoes</button>
+          <button type="button" data-guide-tab="grades" class="guide-tab px-4 py-1.5 rounded-full text-xs font-semibold themed-muted">Samsung &amp; iPhone Grades</button>
+        </div>
+        <div id="guideSizesPanel" class="space-y-4">
+          <div class="overflow-x-auto rounded-2xl border themed-border">
+            <table class="w-full text-xs text-left">
+              <thead class="themed-soft uppercase themed-muted"><tr><th class="px-4 py-2.5">Size</th><th class="px-4 py-2.5">Bust / Chest (cm)</th><th class="px-4 py-2.5">Waist (cm)</th><th class="px-4 py-2.5">UK Fit</th></tr></thead>
+              <tbody class="divide-y themed-border">
+                <tr><td class="px-4 py-2.5 font-semibold">S</td><td class="px-4 py-2.5">84 – 90</td><td class="px-4 py-2.5">68 – 74</td><td class="px-4 py-2.5">UK 8 – 10</td></tr>
+                <tr><td class="px-4 py-2.5 font-semibold">M</td><td class="px-4 py-2.5">91 – 98</td><td class="px-4 py-2.5">75 – 82</td><td class="px-4 py-2.5">UK 12</td></tr>
+                <tr><td class="px-4 py-2.5 font-semibold">L</td><td class="px-4 py-2.5">99 – 106</td><td class="px-4 py-2.5">83 – 90</td><td class="px-4 py-2.5">UK 14 – 16</td></tr>
+                <tr><td class="px-4 py-2.5 font-semibold">XL</td><td class="px-4 py-2.5">107 – 116</td><td class="px-4 py-2.5">91 – 99</td><td class="px-4 py-2.5">UK 18</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="overflow-x-auto rounded-2xl border themed-border">
+            <table class="w-full text-xs text-left">
+              <thead class="themed-soft uppercase themed-muted"><tr><th class="px-4 py-2.5">Shoe EU</th><th class="px-4 py-2.5">Foot Length</th><th class="px-4 py-2.5">Category</th></tr></thead>
+              <tbody class="divide-y themed-border">
+                <tr><td class="px-4 py-2.5 font-semibold">EU 28 – 34</td><td class="px-4 py-2.5">17.5 – 21.5 cm</td><td class="px-4 py-2.5">Kids</td></tr>
+                <tr><td class="px-4 py-2.5 font-semibold">EU 38 – 40</td><td class="px-4 py-2.5">24.0 – 25.5 cm</td><td class="px-4 py-2.5">Adults (S/M)</td></tr>
+                <tr><td class="px-4 py-2.5 font-semibold">EU 41 – 44</td><td class="px-4 py-2.5">26.0 – 28.0 cm</td><td class="px-4 py-2.5">Adults (L)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div id="guideGradesPanel" class="hidden space-y-3 text-xs">
+          <div class="p-4 rounded-2xl themed-soft border"><div class="font-display text-base font-medium mb-1">Grade A — Like New</div><p class="themed-muted">Clean screen, minimal to no marks, battery health <strong>90%+</strong>, unlocked IMEI, 6-month warranty.</p></div>
+          <div class="p-4 rounded-2xl themed-soft border"><div class="font-display text-base font-medium mb-1">Grade B — Very Good</div><p class="themed-muted">Tiny micro-scratches not visible at arm's length, battery health <strong>85% – 89%</strong>, 100% functional, 6-month warranty.</p></div>
+          <div class="p-4 rounded-2xl themed-soft border"><div class="font-display text-base font-medium mb-1">32-Point Check</div><p class="themed-muted">Touch, True Tone, battery cycles, speakers, mic, cameras, FaceID/S Pen, charging port, Wi-Fi/5G, and unlocked check.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/45 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl fade-up relative border themed-border">
+      <button type="button" id="closeProductModal" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white shadow flex items-center justify-center"><i data-lucide="x" class="w-4 h-4"></i></button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div id="wishlistDrawer" class="hidden fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-sm">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl drawer-enter">
+      <div class="px-6 py-4 border-b themed-border flex items-center justify-between">
+        <div class="font-display text-xl font-medium">Saved items</div>
+        <button type="button" id="closeWishlistBtn" class="p-2 rounded-full themed-soft"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div id="wishlistItems" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Basket Drawer -->
+  <div id="cartDrawer" class="hidden fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-sm">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl drawer-enter">
+      <div class="px-6 py-4 border-b themed-border flex items-center justify-between">
+        <div class="font-display text-xl font-medium">Your basket <span id="cartDrawerCount" class="text-xs font-sans font-semibold px-2 py-0.5 rounded-full themed-soft ml-1">0</span></div>
+        <button type="button" id="closeCartBtn" class="p-2 rounded-full themed-soft"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+      <div class="p-5 themed-soft border-t space-y-3">
+        <div><label for="cartRegion" class="block text-[11px] uppercase tracking-wider themed-muted font-semibold mb-1">Delivery zone</label><select id="cartRegion" class="w-full px-3 py-2 rounded-xl bg-white border themed-border text-sm font-medium"></select></div>
+        <div class="flex gap-2">
+          <input id="promoInput" type="text" placeholder="Code: KARIBU10" class="flex-1 px-3 py-2 rounded-xl bg-white border themed-border text-xs uppercase" />
+          <button type="button" id="applyPromoBtn" class="px-4 py-2 rounded-xl themed-ink-bg text-xs font-semibold">Apply</button>
+        </div>
+        <div class="space-y-1.5 text-sm pt-1">
+          <div class="flex justify-between themed-muted"><span>Subtotal</span><span id="cartSubtotal" class="font-medium text-[#2C2825]">KSh 0</span></div>
+          <div id="cartDiscountRow" class="hidden flex justify-between text-[#3E6B4F]"><span>Promo (10%)</span><span id="cartDiscount">- KSh 0</span></div>
+          <div class="flex justify-between themed-muted"><span>Delivery</span><span id="cartDeliveryFee" class="font-semibold text-[#3E6B4F]">FREE</span></div>
+          <div class="flex justify-between text-base font-bold pt-2 border-t themed-border"><span>Total</span><span id="cartTotal">KSh 0</span></div>
+        </div>
+        <button type="button" id="proceedCheckoutBtn" class="w-full py-3 rounded-full themed-accent-bg text-sm font-semibold disabled:opacity-50">Go to checkout</button>
+        <a id="cartWhatsAppBtn" href="https://wa.me/254723294833" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-full bg-[#2E7D5B] text-white text-xs font-semibold">
+          <i data-lucide="message-circle" class="w-4 h-4"></i><span>Order via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/45 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl fade-up relative border themed-border">
+      <div class="sticky top-0 bg-white px-6 py-4 border-b themed-border flex items-center justify-between">
+        <div class="font-display text-xl font-medium">Checkout</div>
+        <button type="button" id="closeCheckoutModal" class="p-2 rounded-full themed-soft"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <form id="checkoutForm" class="p-6 space-y-6">
+        <div class="space-y-3">
+          <div class="text-xs uppercase tracking-wider themed-accent-text font-semibold">1. Where should we deliver?</div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <input id="chkName" type="text" required placeholder="Full name" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm" />
+            <input id="chkPhone" type="tel" required placeholder="Phone number" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <select id="chkRegion" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm"></select>
+            <input id="chkAddress" type="text" required placeholder="Estate / street / landmark" class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F6] border themed-border text-sm" />
+          </div>
+        </div>
+        <div class="space-y-3">
+          <div class="text-xs uppercase tracking-wider themed-accent-text font-semibold">2. How would you like to pay?</div>
+          <div class="grid grid-cols-3 gap-2.5">
+            <button type="button" data-pay="mpesa" class="pay-tab p-3 rounded-xl border-2 border-[#3E6B4F] bg-[#EEF4F0] text-left"><div class="font-semibold text-sm">M-Pesa</div><div class="text-[11px] themed-muted">STK Prompt</div></button>
+            <button type="button" data-pay="credit" class="pay-tab p-3 rounded-xl border-2 themed-border bg-white text-left"><div class="font-semibold text-sm">Credit Card</div><div class="text-[11px] themed-muted">Visa / MC</div></button>
+            <button type="button" data-pay="debit" class="pay-tab p-3 rounded-xl border-2 themed-border bg-white text-left"><div class="font-semibold text-sm">Debit Card</div><div class="text-[11px] themed-muted">Bank card</div></button>
+          </div>
+          <div id="payMpesaPanel" class="p-4 rounded-xl bg-[#EEF4F0] border border-[#CFE0D5] space-y-2">
+            <p class="text-xs text-[#2C4735]">Enter your M-Pesa phone number for a simulated STK prompt (Paybill 522522). Real charges need a live Daraja backend.</p>
+            <input id="mpesaNumber" type="tel" placeholder="07XX XXX XXX" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#CFE0D5] text-sm" />
+          </div>
+          <div id="payCardPanel" class="hidden p-4 rounded-xl themed-soft border space-y-3">
+            <div class="flex justify-between text-xs"><strong id="cardPanelTitle">Credit Card</strong><span class="themed-muted">Demo mode — don't enter real card</span></div>
+            <input id="cardHolder" type="text" placeholder="Cardholder name" class="w-full px-3.5 py-2 rounded-xl bg-white border themed-border text-sm" />
+            <input id="cardNumber" type="text" maxlength="19" placeholder="4532 0192 8473 1094" class="w-full px-3.5 py-2 rounded-xl bg-white border themed-border text-sm tracking-wider" />
+            <div class="grid grid-cols-2 gap-3">
+              <input id="cardExpiry" type="text" maxlength="5" placeholder="MM/YY" class="w-full px-3.5 py-2 rounded-xl bg-white border themed-border text-sm" />
+              <input id="cardCvv" type="text" maxlength="4" placeholder="CVV" class="w-full px-3.5 py-2 rounded-xl bg-white border themed-border text-sm" />
+            </div>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl themed-soft border space-y-1.5 text-sm">
+          <div class="flex justify-between themed-muted"><span>Items (<span id="chkItemCount">0</span>)</span><span id="chkSubtotal">KSh 0</span></div>
+          <div id="chkDiscountRow" class="hidden flex justify-between text-[#3E6B4F]"><span>Promo</span><span id="chkDiscount">- KSh 0</span></div>
+          <div class="flex justify-between themed-muted"><span>Delivery</span><span id="chkDelivery" class="font-semibold text-[#3E6B4F]">FREE</span></div>
+          <div class="flex justify-between font-bold text-base pt-2 border-t themed-border"><span>Total due</span><span id="chkTotal">KSh 0</span></div>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-full themed-ink-bg text-sm font-semibold">Confirm demo order</button>
+      </form>
+      <div id="orderSuccessView" class="hidden p-8 text-center space-y-4">
+        <h3 class="font-display text-3xl font-medium">Thank you — order noted.</h3>
+        <p class="text-sm themed-muted max-w-md mx-auto" id="orderSuccessText"></p>
+        <div class="themed-soft border rounded-2xl p-4 text-left text-sm max-w-md mx-auto space-y-2" id="orderReceiptDetails"></div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button type="button" id="trackThisOrderBtn" class="px-5 py-2.5 rounded-full themed-accent-bg text-sm font-semibold">Track this order</button>
+          <button type="button" id="continueShoppingBtn" class="px-5 py-2.5 rounded-full bg-white border themed-border text-sm font-semibold">Back to shop</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Friendly Help Desk Chat (re-skinned from generic AI bot) -->
+  <div class="fixed bottom-5 right-5 z-40">
+    <div id="chatWindow" class="hidden mb-3 w-[335px] sm:w-[375px] h-[470px] max-h-[75vh] bg-white rounded-3xl shadow-2xl border themed-border flex flex-col overflow-hidden fade-up">
+      <div class="px-4 py-3.5 themed-ink-bg flex items-center justify-between">
+        <div>
+          <div class="font-display text-base font-medium">SokoLoop Help</div>
+          <div class="text-[11px] opacity-75">Quick answers, anytime</div>
+        </div>
+        <button type="button" id="closeChatBtn" class="p-1.5 rounded-full hover:bg-white/10"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-[#FAF8F6] text-sm"></div>
+      <div class="px-3 py-2 bg-white border-t themed-border flex gap-1.5 overflow-x-auto no-scrollbar">
+        <button type="button" class="chat-chip shrink-0 px-3 py-1 rounded-full themed-soft text-[11px] font-semibold" data-q="What is your return policy?">5-day returns</button>
+        <button type="button" class="chat-chip shrink-0 px-3 py-1 rounded-full themed-soft text-[11px] font-semibold" data-q="How do I track my order?">Track order</button>
+        <button type="button" class="chat-chip shrink-0 px-3 py-1 rounded-full themed-soft text-[11px] font-semibold" data-q="How can I sell my item?">Sell with us</button>
+        <button type="button" class="chat-chip shrink-0 px-3 py-1 rounded-full themed-soft text-[11px] font-semibold" data-q="What are the delivery fees?">Delivery</button>
+      </div>
+      <form id="chatForm" class="p-3 bg-white border-t themed-border flex items-center gap-2">
+        <input id="chatInput" type="text" placeholder="Ask us anything..." class="flex-1 px-3.5 py-2 rounded-full bg-[#FAF8F6] border themed-border text-sm focus:outline-none" />
+        <button type="submit" class="w-9 h-9 rounded-full themed-accent-bg flex items-center justify-center shrink-0"><i data-lucide="send" class="w-4 h-4"></i></button>
+      </form>
+    </div>
+
+    <button type="button" id="chatToggleBtn" class="ml-auto flex items-center gap-2 px-4 py-3 rounded-full themed-ink-bg shadow-lg text-sm font-semibold">
+      <i data-lucide="message-circle" class="w-4 h-4"></i>
+      <span>Need help?</span>
+    </button>
+  </div>
+
+  <div id="toastContainer" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[60] space-y-2 pointer-events-none"></div>
+
+  <script src="app.js"></script>
+  <div id="snowLayer" class="hidden" aria-hidden="true"></div>
+</body>
+</html>
